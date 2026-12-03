@@ -1,5 +1,23 @@
 # Ruby’s Signature Android setup and validation
 
+## Native portfolio brief validation — 3 December 2026
+
+Used the installed Flutter and Android toolchain. The delivered debug package is `com.rubyssignature.app`, version name `0.3.0`, version code `8`, minimum Android API 24 and target API 36. The earlier local build used version code 7. Android Build Tools verified the package, launch activity and packaged catalog and branding.
+
+| Command | Result |
+| --- | --- |
+| `flutter pub get` | Passed. The resolver reported three newer transitive versions outside the current constraints. |
+| `dart format .` | Passed. |
+| `flutter analyze` | Passed with zero issues after correcting an initial null-aware collection lint. |
+| `flutter test` | All 15 tests passed, including product search, populated product enquiries, design filters, project-linked requests, saving and removing references, app navigation and form validation. |
+| `flutter build apk --debug` | Passed. Output is `build/app/outputs/flutter-apk/app-debug.apk`. |
+
+Flutter widget tests exercised 360- and 414-pixel logical phone widths. All 84 referenced catalog photos were present.
+
+The APK installed on an isolated Android 16 (API 36) Pixel 6 emulator. The smoke test opened Home and Designs, applied the Classic filter, opened Singh Residence, carried the project reference into Book, and used Android Back to return to Home. A separate cold launch displayed Home in airplane mode with no active default network. The first emulator attempt rejected the requested partition size. A supported partition size allowed the emulator to boot. Initial automation queried the accessibility hierarchy before the first frame, then succeeded once the app had drawn.
+
+The earlier environment and build notes below are historical.
+
 ## Environment checked
 
 | Component | Finding |

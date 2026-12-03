@@ -4,6 +4,20 @@ abstract final class CustomerConfig {
   static const email = 'rubyssignatures@gmail.com';
   static const telephone = '+918307401849';
   static const whatsAppNumber = '918307401849';
+  static const showrooms = [
+    (
+      name: 'Chandigarh',
+      address: 'SCO 841, NAC, Manimajra, Chandigarh',
+      hours: 'Mon–Sat, 10:30 am – 8 pm',
+      map: 'https://maps.app.goo.gl/F9eUv4DMckppBzqL9',
+    ),
+    (
+      name: 'Yamunanagar',
+      address: 'Shopping Arcade, Hotel Sapphire, Jagadhri Road, Yamunanagar',
+      hours: 'Mon–Sat, 10 am – 7 pm',
+      map: 'https://maps.app.goo.gl/XyEAwGgZScwrrdpS8',
+    ),
+  ];
   static const consultationTypes = [
     'Showroom Consultation',
     'Interior Design Consultation',
@@ -17,8 +31,11 @@ abstract final class CustomerConfig {
     'Blinds',
     'Bedding',
     'Cushions',
-    'Table Linen',
+    'Handcrafted Table Linen',
+    'Trims & Laces',
     'Wallpapers',
+    'Artefacts',
+    'Gift Hampers',
     'Other Home Furnishings',
   ];
   static final products = websiteHome.resolve('/pro/');

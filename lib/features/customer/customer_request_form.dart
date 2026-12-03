@@ -10,6 +10,9 @@ class CustomerRequestForm extends StatefulWidget {
     required this.preferences,
     required this.editPreferences,
     required this.openContactPage,
+    this.initialCategory,
+    this.designReference,
+    this.clearDesignReference,
     super.key,
   });
 
@@ -17,6 +20,9 @@ class CustomerRequestForm extends StatefulWidget {
   final Map<String, String> preferences;
   final Future<Map<String, String>?> Function() editPreferences;
   final VoidCallback openContactPage;
+  final String? initialCategory;
+  final String? designReference;
+  final VoidCallback? clearDesignReference;
 
   @override
   State<CustomerRequestForm> createState() => _CustomerRequestFormState();
@@ -43,6 +49,7 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
         ? 'Appointment request'
         : 'Customer enquiry';
     final summary = requestSummary(subject, {
+      'Design reference': ?widget.designReference,
       ..._details,
       if (_includePreferences) ..._preferences,
     });
@@ -85,10 +92,12 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
     String label,
     List<String> choices, {
     ValueChanged<String?>? onChanged,
+    String? initialValue,
   }) => Padding(
     padding: const EdgeInsets.only(bottom: 14),
     child: DropdownButtonFormField<String>(
       isExpanded: true,
+      initialValue: initialValue,
       decoration: InputDecoration(labelText: label, helperText: 'Required'),
       items: [
         for (final choice in choices)
@@ -142,6 +151,7 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
   @override
   Widget build(BuildContext context) {
     final formats = MaterialLocalizations.of(context);
+    final typography = Theme.of(context).textTheme;
     return SafeArea(
       child: Form(
         key: _form,
@@ -154,9 +164,33 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
                 widget.appointment
                     ? 'Request an appointment'
                     : 'Customer enquiry',
-                style: Theme.of(context).textTheme.headlineSmall,
+                style: typography.headlineSmall?.copyWith(fontFamily: 'serif'),
               ),
-              const SizedBox(height: 16),
+              const SizedBox(height: 8),
+              Text(
+                widget.appointment
+                    ? 'Choose a preferred time, then send your request by WhatsApp or email.'
+                    : 'Tell us what you’re looking for so the showroom can help.',
+                style: typography.bodyMedium,
+              ),
+              if (widget.designReference case final reference?) ...[
+                const SizedBox(height: 12),
+                Card(
+                  margin: EdgeInsets.zero,
+                  child: ListTile(
+                    title: const Text('Design reference'),
+                    subtitle: Text(reference),
+                    trailing: IconButton(
+                      tooltip: 'Clear design reference',
+                      onPressed: widget.clearDesignReference,
+                      icon: const Icon(Icons.close),
+                    ),
+                  ),
+                ),
+              ],
+              const SizedBox(height: 24),
+              Text('Contact details', style: typography.titleMedium),
+              const SizedBox(height: 10),
               _text('Full name'),
               _text(
                 'Mobile number',
@@ -172,6 +206,9 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
                 maxLength: 180,
               ),
               if (widget.appointment) ...[
+                const SizedBox(height: 10),
+                Text('Visit details', style: typography.titleMedium),
+                const SizedBox(height: 10),
                 _choice(
                   'Consultation type',
                   CustomerConfig.consultationTypes,
@@ -230,7 +267,14 @@ class _CustomerRequestFormState extends State<CustomerRequestForm> {
                   maxLength: 450,
                 ),
               ] else ...[
-                _choice('Product category', CustomerConfig.categories),
+                const SizedBox(height: 10),
+                Text('Enquiry details', style: typography.titleMedium),
+                const SizedBox(height: 10),
+                _choice(
+                  'Product category',
+                  CustomerConfig.categories,
+                  initialValue: widget.initialCategory,
+                ),
                 _text('Subject'),
                 _text('Message', lines: 4, maxLength: 600),
                 _choice('Preferred contact method', ['Phone', 'Email']),

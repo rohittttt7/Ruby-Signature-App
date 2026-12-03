@@ -1,42 +1,21 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_constants.dart';
+import '../catalog/catalog.dart';
 
 class SplashScreen extends StatelessWidget {
-  const SplashScreen({super.key, this.progress});
-
-  final double? progress;
+  const SplashScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    return ColoredBox(
-      color: theme.colorScheme.surface,
-      child: Center(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text(
-                appName,
-                textAlign: TextAlign.center,
-                style: theme.textTheme.headlineLarge?.copyWith(
-                  color: theme.colorScheme.primary,
-                  fontFamily: 'serif',
-                  fontWeight: FontWeight.w600,
-                ),
-              ),
-              const SizedBox(height: 24),
-              SizedBox(
-                width: 120,
-                child: LinearProgressIndicator(
-                  value: progress,
-                  semanticsLabel: 'Loading website',
-                ),
-              ),
-            ],
-          ),
+    return Center(
+      child: Semantics(
+        label: 'Loading $appName',
+        child: Image.asset(
+          brandWordmark,
+          width: 174,
+          excludeFromSemantics: true,
+          errorBuilder: (_, _, _) => const Text(appName),
         ),
       ),
     );

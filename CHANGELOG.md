@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.3.0+8 — Native app brief
+
+- Added dedicated Products and Designs tabs, featured collections, and showroom access from Home.
+- Added room and style filters for designs with supporting website descriptions. Project details show published locations where available.
+- Added a similar-design request that carries the project reference into the existing appointment form and review.
+- Kept saved designs accessible from the browse screens and More. Added an official website action in More.
+- Separated bundled catalog loading from the model and documented the references, artwork, and implementation.
+- Used version name 0.3.0 as requested with Android build code 8.
+
+## 0.5.1
+
+- Expanded all nine product collections with descriptions, enquiry guidance and a preselected product category.
+- Added a native About page for Ruby Gupta, the studio, and its showrooms. Replaced incomplete project summaries where the website provided enough information.
+
+## 0.5.0
+
+- Refined Home, catalog cards, saved designs, and navigation with a consistent cream and forest green palette.
+- Added offline catalog search and kept the appointment action visible while browsing design details.
+
+## 0.4.1
+
+- Matched the Android launch screen and Flutter loading screen with the original wordmark on a cream background.
+- Added a brief fade into Home that respects reduced-motion settings. Refined the Home photo, app bar, and appointment action.
+
+## 0.4.0
+
+- Replaced Home and Explore’s WebView with native Flutter catalog and project screens. The bundled snapshot includes nine product collections, 20 projects, and 84 photos.
+- Added native showroom, direction, and contact screens. Existing appointment and enquiry drafts, design preferences, and local bookmarks remain available.
+- Used the original website wordmark and logo. The website returned the default WordPress favicon, so the Android launcher uses the company’s logo monogram.
+- Compared Android entry points and bundled resources in the previous Ruby’s Signature APK and the official open-source NewPipe APK. Reviewed Flutter’s navigation samples for the tab and detail structure. [NewPipe release](https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3) · [Flutter samples](https://github.com/flutter/samples)
+
 ## 0.3.0
 
 - Appointment review offers WhatsApp at +91 83074 01849 and the existing support email. Customers review and send the prepared draft in the selected app.

@@ -1,0 +1,382 @@
+{
+  "hero": "hero-1.webp",
+  "portrait": "studio-1.webp",
+  "entries": [
+    {
+      "title": "Curtains",
+      "type": "product",
+      "description": "Made-to-measure curtains for living rooms, bedrooms and other spaces. Discuss fabric, colour and the amount of light and privacy you want with the showroom.",
+      "path": "/pro/curtains/",
+      "images": [
+        "curtains-1.webp",
+        "curtains-2.webp",
+        "curtains-3.webp"
+      ],
+      "enquiryTip": "Share the window width and height, a room photo and any fabric or colour preferences."
+    },
+    {
+      "title": "Blinds",
+      "type": "product",
+      "description": "Customised blinds for window treatments that suit the room and its everyday use. The showroom can explain the options for light control and privacy.",
+      "path": "/pro/blinds/",
+      "images": [
+        "blinds-1.webp",
+        "blinds-2.webp"
+      ],
+      "enquiryTip": "Share the window dimensions and whether your priority is light control, privacy or both."
+    },
+    {
+      "title": "Bedding",
+      "type": "product",
+      "description": "Coordinate bedsheets, bedcovers, dohars (lightweight covers) and bed throws. Choose individual pieces or discuss a coordinated look for the bedroom.",
+      "path": "/pro/bedding/",
+      "images": [
+        "bedding-1.webp",
+        "bedding-2.webp",
+        "bedding-3.webp"
+      ],
+      "enquiryTip": "Share the mattress size, the pieces you need and your preferred colours."
+    },
+    {
+      "title": "Cushions",
+      "type": "product",
+      "description": "Cushion covers for sofas, chairs and beds. Use them to bring colour, pattern or texture into a room and coordinate with existing furnishings.",
+      "path": "/pro/cushions/",
+      "images": [
+        "cushions-1.webp",
+        "cushions-2.webp",
+        "cushions-3.webp"
+      ],
+      "enquiryTip": "Share cushion sizes, quantities and a photo of the furniture or fabric you want to match."
+    },
+    {
+      "title": "Handcrafted Table Linen",
+      "type": "product",
+      "description": "Handcrafted linen for everyday tables and special occasions. Explore the collection for designs such as placemats and discuss how to coordinate them with your table setting.",
+      "path": "/pro/handcrafted-table-linen/",
+      "images": [
+        "handcrafted-table-linen-1.webp",
+        "handcrafted-table-linen-2.webp",
+        "handcrafted-table-linen-3.webp"
+      ],
+      "enquiryTip": "Share the table size, number of place settings and the occasion, if applicable."
+    },
+    {
+      "title": "Trims & Laces",
+      "type": "product",
+      "description": "Decorative trims and borders for finishing soft furnishings. The collection includes beaded, tassel and ring lace designs.",
+      "path": "/pro/trims-laces/",
+      "images": [
+        "trims-laces-1.webp",
+        "trims-laces-2.webp",
+        "trims-laces-3.webp"
+      ],
+      "enquiryTip": "Share the furnishing you want to finish, a fabric photo or swatch and the length you need."
+    },
+    {
+      "title": "Wallpapers",
+      "type": "product",
+      "description": "Decorative wallpaper for adding pattern or colour to a room, including designs such as damask. Explore options for a feature wall or a wider room scheme.",
+      "path": "/pro/wallpapers/",
+      "images": [
+        "wallpapers-1.webp"
+      ],
+      "enquiryTip": "Share the wall dimensions, a room photo and the pattern or colour you are considering."
+    },
+    {
+      "title": "Artefacts",
+      "type": "product",
+      "description": "Curated decorative objects for styling shelves, consoles and other areas of the home. Browse the collection for pieces that suit your space.",
+      "path": "/pro/artefacts/",
+      "images": [
+        "artefacts-1.webp",
+        "artefacts-2.webp",
+        "artefacts-3.webp"
+      ],
+      "enquiryTip": "Share where the piece will go and any size, finish or colour preferences."
+    },
+    {
+      "title": "Gift Hampers",
+      "type": "product",
+      "description": "Gift hampers from the Ruby’s Signature collection for special occasions. Ask the showroom about current contents and options.",
+      "path": "/pro/gift-hampers/",
+      "images": [
+        "gift-hampers-1.webp"
+      ],
+      "enquiryTip": "Share the occasion, how many hampers you need and when you need them."
+    },
+    {
+      "title": "Noble Callista, Delhi",
+      "type": "project",
+      "description": "A styling project featuring curtains, carpets and decorative accents selected for the interiors.",
+      "path": "/projects/noble_callista_delhi/",
+      "images": [
+        "noble_callista_delhi-1.webp",
+        "noble_callista_delhi-2.webp",
+        "noble_callista_delhi-3.webp"
+      ],
+      "location": "Delhi"
+    },
+    {
+      "title": "Noble Willasa, Mohali",
+      "type": "project",
+      "description": "An interior staging project by Ruby’s Signature in Mohali.",
+      "path": "/projects/noble_willasa_mohali/",
+      "images": [
+        "noble_willasa_mohali-1.webp",
+        "noble_willasa_mohali-2.webp",
+        "noble_willasa_mohali-3.webp"
+      ],
+      "location": "Mohali"
+    },
+    {
+      "title": "Gulati’s Residence, Chandigarh",
+      "type": "project",
+      "description": "Deeply comfortable and excitingly modern, ‘Living Area’ was canvassed with combinations of the greys, the ochre, and the teal.\n\nThe drawing-room took up a typical classic outline adorned with ornate valances, the curtains and cushions are accessorized with trims and tassels.\n\nEnergized from classical antiquity ‘Dining Area’ was offered a neoclassic touch with Pastel hues of pinks & whites, Embroidered sheer curtains, and of course the Plush velvet upholstery",
+      "path": "/projects/gulatis_residence/",
+      "images": [
+        "gulatis_residence-1.webp",
+        "gulatis_residence-2.webp",
+        "gulatis_residence-3.webp"
+      ],
+      "location": "Chandigarh",
+      "rooms": [
+        "Living room"
+      ],
+      "styles": [
+        "Contemporary"
+      ]
+    },
+    {
+      "title": "Sample Flat, Sivanta Greens, Mohali",
+      "type": "project",
+      "description": "A model apartment in Mohali with a neutral palette, accents of colour and layered textiles. Suede, velvet and cotton sit alongside throws and brass and glass objects.",
+      "path": "/projects/sivanta_greens/",
+      "images": [
+        "sivanta_greens-1.webp",
+        "sivanta_greens-2.webp",
+        "sivanta_greens-3.webp"
+      ],
+      "location": "Sivanta Greens, Mohali",
+      "rooms": [
+        "Living room",
+        "Bedroom"
+      ],
+      "styles": [
+        "Contemporary"
+      ]
+    },
+    {
+      "title": "Chandra Residence, Haryana",
+      "type": "project",
+      "description": "A residential project in Haryana. Browse the gallery for a closer look at the interiors.",
+      "path": "/projects/chandra_residence/",
+      "images": [
+        "chandra_residence-1.webp",
+        "chandra_residence-2.webp",
+        "chandra_residence-3.webp"
+      ],
+      "location": "Haryana"
+    },
+    {
+      "title": "Singh Residence, Chandigarh",
+      "type": "project",
+      "description": "A home with classic English styling. The furnishings pair velvet, satin and embroidered trims in the formal rooms with suede and leatherette in the modern spaces. Window treatments and coordinated bedding complete the scheme.",
+      "path": "/projects/singh_residence/",
+      "images": [
+        "singh_residence-1.webp",
+        "singh_residence-2.webp",
+        "singh_residence-3.webp"
+      ],
+      "location": "Chandigarh",
+      "rooms": [
+        "Living room",
+        "Bedroom",
+        "Dining room"
+      ],
+      "styles": [
+        "Classic"
+      ]
+    },
+    {
+      "title": "Garg Residence, Panchkula",
+      "type": "project",
+      "description": "Garg Residence, located in a posh colony of Panchkula is mentioned among the top beautiful homes in India. The focal points of this project were curtains, cushions, and upholstery. Every piece was done to match the luxurious and comfy vision of the family. The results were astonishing as we ended up with a majestically modern and stylish home with smooth all-over interiors.",
+      "path": "/projects/garg_residence/",
+      "images": [
+        "garg_residence-1.webp",
+        "garg_residence-2.webp",
+        "garg_residence-3.webp"
+      ],
+      "location": "Panchkula"
+    },
+    {
+      "title": "Sample Flat, Marbella Grand, Mohali, Punjab",
+      "type": "project",
+      "description": "The sample flat for Marbella Grand, Mohali, was designed to make it look inviting and to cater to the imagination of the prospective buyer. Our scope of work included doing complete soft furnishing comprising curtains, cushions, bedding, carpets and we also did the artifacts and cushions. It was a warm design intended to arouse the ‘Yes’ feeling in visitors.",
+      "path": "/projects/marbella_grand/",
+      "images": [
+        "marbella_grand-1.webp",
+        "marbella_grand-2.webp",
+        "marbella_grand-3.webp"
+      ],
+      "location": "Marbella Grand, Mohali, Punjab"
+    },
+    {
+      "title": "Bansal Residence, Chandigarh",
+      "type": "project",
+      "description": "Celebrating modernity, elegance and timeless comfort, this homely abode furnished by Ruby’s Signature is spruced up with accents of azure. Tastefully classy, the inviting and functional window dressings accompanied by cozy bedding give an enriching feel to the bedrooms. The subtle color palettes with accents of colors reflecting each members personality defines the house and its residents. Swipe down to take a complete tour.",
+      "path": "/projects/bansal_residence/",
+      "images": [
+        "bansal_residence-1.webp",
+        "bansal_residence-2.webp",
+        "bansal_residence-3.webp"
+      ],
+      "location": "Chandigarh"
+    },
+    {
+      "title": "Sample Flat, Sushma Valencia, Zirakpur, Haryana",
+      "type": "project",
+      "description": "A model apartment in Zirakpur. Ruby’s Signature styled the rooms with curtains, cushions, bedding, carpets and decorative objects.",
+      "path": "/projects/sushma_valencia/",
+      "images": [
+        "sushma_valencia-1.webp",
+        "sushma_valencia-2.webp",
+        "sushma_valencia-3.webp"
+      ],
+      "location": "Sushma Valencia, Zirakpur, Haryana",
+      "rooms": [
+        "Living room",
+        "Bedroom"
+      ],
+      "styles": []
+    },
+    {
+      "title": "Gaba Residence, Haryana",
+      "type": "project",
+      "description": "A luxurious house which inhabits a joint family, with focus on personalization and comfort, the furnishings add a certain flavour to the residence, with undercurrents of innocence and fun. Infused with Indian and international influences, Ruby’s Signature infused an amalgamation of luxury, whimsy and homely warmth. By setting desired moods with plush fabrics and ethereal sheers, to narrating the design tale with the window styles.",
+      "path": "/projects/gaba_residence_1/",
+      "images": [
+        "gaba_residence_1-1.webp",
+        "gaba_residence_1-2.webp",
+        "gaba_residence_1-3.webp"
+      ],
+      "location": "Haryana"
+    },
+    {
+      "title": "Jain Residence, New Delhi",
+      "type": "project",
+      "description": "Drawing from the opulent, contemporary aesthetic, this 5,000sq.ft residential space features neutral tones of off-whites and greys and a profusion of rich hues of greens and blues inspired by nature. The home is interspersed with brass highlights on different furniture pieces and a section of laser-cut panels with embossed wall décor. And yet, this is exactly the visual identity that the Principle Designer at Ruby’s Signature, Ruby Gupta, has managed to confer in this residential home. “The client didn’t want to tamper with the built of the house. Instead, they wanted a very elegant and graceful setting, with a sense of grandeur in the form of furniture, furnishings, and décor as its crowning glory. Since the walls were already done in neutrals, our palette was dominated by tones of off-whites and greys. However, every room has been meticulously planned and decorated in accordance with the preferences of our client,” says the lead designer at Ruby’s Signature.",
+      "path": "/projects/noble-callista-2/",
+      "images": [
+        "noble-callista-2-1.webp",
+        "noble-callista-2-2.webp",
+        "noble-callista-2-3.webp"
+      ],
+      "location": "New Delhi",
+      "rooms": [],
+      "styles": [
+        "Contemporary"
+      ]
+    },
+    {
+      "title": "Gupta Residence, Panchkula, Haryana",
+      "type": "project",
+      "description": "This beautiful home designed for an upbeat family truly anchors their personalities. Furnishings by Ruby’s Signature add a chin and crisp look to the abode. With pastel and soft color palettes, the play of plush and textured fabrics gives an elegant look.",
+      "path": "/projects/gupta-residence/",
+      "images": [
+        "gupta-residence-1.webp",
+        "gupta-residence-2.webp",
+        "gupta-residence-3.webp"
+      ],
+      "location": "Panchkula, Haryana"
+    },
+    {
+      "title": "APARTMENT 904 by Ruby’s Signature",
+      "type": "project",
+      "description": "A 4BHK, 2000-square-feet home in Chandigarh opens up views to verdant greenery outside while maintaining a warm and inviting vibe inside. The clients (a couple with three kids) wanted the home to reflect elegance while being a warm family nest. “We aimed at creating a space which perfectly concocted their sentiments, family values, and every member’s individual characteristic. Draped in earthy tones of beiges and browns with highlights of woven accents, this home is a perfect example of a Modern-Artisanal Home. Throughout the space, textures and patterns balanced with metal accents give a feeling of true elegance and luxury.” Said Ruby Gupta, Chief Designer of Ruby’s Signature.\n\nThe house opens into an entry passage that radiates a sense of warmth with wooden panels and white hues. A decorative cabinet paired with a mirror and decked with delicate flowers adds to the overall sense of comfort and warmth of the apartment.\n\nAt the end of the entry passage, a sprawling room splits from the living and dining room to form a private seating with an expandable physical partition. The Drawing Room sports furniture in earthy tones. The subtle grey accent wall enhances the green color of the suede armchairs while soft furnishings in similar hues and tones add grace to the overall look. For enhancing the luxe factor patterned cushions and delicate trims are teamed with metal accents.",
+      "path": "/projects/apartment-904/",
+      "images": [
+        "apartment-904-1.webp",
+        "apartment-904-2.webp",
+        "apartment-904-3.webp"
+      ],
+      "location": "Chandigarh"
+    },
+    {
+      "title": "Garg Residence, Haryana",
+      "type": "project",
+      "description": "The aim of this project was to create a personal sanctuary with soothing interiors rich in elegance. Whilst the clients wanted the room to ooze comfort, the muted color palette of champagne, shades of gray with the occasional pop of royal blue reflected serendipity. Quilted bedding sets with accents of traditional motifs and embroidered details add a tinge of opulence to the interiors.The windows adorned with beautiful intricate curtains made the room more inviting and sunlit",
+      "path": "/projects/garg-residence/",
+      "images": [
+        "garg-residence-1.webp",
+        "garg-residence-2.webp",
+        "garg-residence-3.webp"
+      ],
+      "location": "Haryana"
+    },
+    {
+      "title": "The Sample flat for Noble Callista, Mohali",
+      "type": "project",
+      "description": "The sample flat for Noble Callista, Mohali, was designed to make it look inviting and to cater to the imagination of the prospective buyer. Our scope of work included doing complete soft furnishing and staging the apartment. Soft furnishings comprised of curtains, cushions, bedding, carpets, and bath linen. All these were further accentuated with decor pieces put in a way to arouse the feeling of “yes” in the visitors. The transformation of an apartment into a home was completed.",
+      "path": "/projects/noble-callista/",
+      "images": [
+        "noble-callista-1.webp",
+        "noble-callista-2.webp",
+        "noble-callista-3.webp"
+      ],
+      "location": "Mohali"
+    },
+    {
+      "title": "Sivanta Residency, Mohali",
+      "type": "project",
+      "description": "“For this Show flat, we adopted a modern and clutter-free approach. Majorly influenced by the requirement to balance space and function, that embodies warmth and luxury, for the visitors to imagine their new beautiful abode”, said Ruby Gupta, Creative Director, Ruby’s Signature.\n\nStanding in all its glory at 1700sqft, for this apartment designers have carefully maneuvered functionality and aesthetics to give the space a larger and brighter feel.\n\nThe first and the most formal space of the home , is a composition of modern luxury furniture with distinct shapes and lines, accentuated with minimal window dressing with subtle embroidery details and décor items such as statement cushions, wall art, smart accessories and off course, flowers and foliage to liven up the space.",
+      "path": "/projects/sivanta-residency/",
+      "images": [
+        "sivanta-residency-1.webp",
+        "sivanta-residency-2.webp",
+        "sivanta-residency-3.webp"
+      ],
+      "location": "Mohali",
+      "rooms": [],
+      "styles": [
+        "Contemporary"
+      ]
+    },
+    {
+      "title": "Blue Channel, Hotel Sapphire",
+      "type": "project",
+      "description": "",
+      "path": "/projects/satija-residence-2-2/",
+      "images": [
+        "satija-residence-2-2-1.webp",
+        "satija-residence-2-2-2.webp",
+        "satija-residence-2-2-3.webp"
+      ]
+    },
+    {
+      "title": "Goyal Residence, Noida",
+      "type": "project",
+      "description": "Exhibiting its spring-like bright and open vibe is this luxurious home for a family of five, located in the beautiful Jaypee Greens, Greater Noida . Spread across 14,000 sqft., the Goel Residence is an ode to lavish neoclassical exteriors, rich with splendor and imbued with contemporary elements in the interiors. Ruby Gupta , founder of her eponymous furnishings firm with her team transformed this spacious home with admirable design expertise, crafty décor elements and refreshing pops of color, pattern, and intricacy added through furnishings.\n\n“The client wanted their space to transform into a warm, welcoming, and luxurious home, comprising of a blend of different styles” , she said when asked about the design intent. With attention to detail being paramount, every element has been meticulously incorporated.\n\nThe space then opens into the dining and living room that presents a vibrant painting putting together a picturesque corner with the massive stone table and delicate chandelier.",
+      "path": "/projects/satija-residence-2/",
+      "images": [
+        "satija-residence-2-1.webp",
+        "satija-residence-2-2.webp",
+        "satija-residence-2-3.webp"
+      ],
+      "location": "Noida"
+    },
+    {
+      "title": "Satija Residence, Chandigarh",
+      "type": "project",
+      "description": "Nestled within a vibrant neighborhood of the City Beautiful, Chandigarh, this enchanting residence is spread over an area of 3500 sq. ft. This encapsulating home is owned by a family of five and their two beloved dogs, who run a successful business specializing in Indian handicrafts and antiques. Their passion for these treasures is evident throughout the house, where modern and heritage design elements blend seamlessly.\n\nUniting the warmth of tradition with contemporary design, the talented designer duo, Mrs. Ruby Gupta and Ms. Vanya Aggarwal have skilfully curated a space that harmoniously blends the beauty of Indian craftsmanship with modern-day sensibilities and comforts.\n\nAs one steps into this abode, a symphony of textures, colors, and intricate detailing instantly captures the eye. The drawing room boasts classicism with beautifully carved furniture and a fireplace, infused with the most trending traditional element, cane. Done in tones of ivory, and beige, the drapes ensure the rich ambience of the formal space while adding a palatial feel with the embroidered accents and sumptuous damask fabrics.",
+      "path": "/projects/satija-residence/",
+      "images": [
+        "satija-residence-1.webp",
+        "satija-residence-2.webp",
+        "satija-residence-3.webp"
+      ],
+      "location": "Chandigarh"
+    }
+  ]
+}

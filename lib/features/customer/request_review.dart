@@ -55,7 +55,7 @@ class _RequestReviewState extends State<RequestReview> {
           ? 'Review and send the draft in your email app.'
           : widget.appointment
           ? 'Couldn’t open an email app. You can use WhatsApp instead.'
-          : 'Couldn’t open an email app. You can copy the details and use the website form.';
+          : 'Couldn’t open an email app. You can copy the details or call the showroom.';
     });
   }
 
@@ -113,7 +113,7 @@ class _RequestReviewState extends State<RequestReview> {
                   Navigator.pop(context);
                   widget.openContactPage();
                 },
-                child: const Text('Open website contact form'),
+                child: const Text('View showroom contact details'),
               ),
             if (_feedback != null)
               Semantics(liveRegion: true, child: Text(_feedback!)),

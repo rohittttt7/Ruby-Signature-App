@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:rubys_signature_app/app/customer_home.dart';
 import 'package:rubys_signature_app/core/contact_launcher.dart';
+import 'package:rubys_signature_app/features/catalog/catalog.dart';
 import 'package:rubys_signature_app/features/customer/customer_request_form.dart';
 import 'package:rubys_signature_app/features/customer/request_data.dart';
 import 'package:rubys_signature_app/features/saved_designs/bookmark_store.dart';
@@ -217,31 +218,109 @@ void main() {
   }
 
   testWidgets(
-    'native destinations keep the website widget and open the customer form',
+    'native destinations browse, save and reopen designs and open customer forms',
     (tester) async {
+      await tester.binding.setSurfaceSize(const Size(414, 900));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+      final catalog = (await tester.runAsync(
+        CatalogRepository(rootBundle).load,
+      ))!;
       await tester.pumpWidget(
         MaterialApp(
           home: CustomerHome(
-            website: const Text('Company website'),
+            catalog: catalog,
             bookmarkStore: BookmarkStore(preferences: _MemoryPreferences()),
           ),
         ),
       );
-      expect(find.text('Company website'), findsOneWidget);
-      await tester.tap(find.byIcon(Icons.explore_outlined));
       await tester.pumpAndSettle();
-      expect(find.text('Company website'), findsOneWidget);
-      await tester.tap(find.byIcon(Icons.event_outlined));
+      expect(find.text('Interior design & home furnishings'), findsOneWidget);
+      await tester.tap(find.text('Products'));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'no matches here');
+      await tester.pumpAndSettle();
+      expect(find.textContaining('No matches.'), findsOneWidget);
+      await tester.tap(find.byTooltip('Clear search'));
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Curtains'));
+      await tester.pumpAndSettle();
+      expect(find.text('Product collection'), findsOneWidget);
+      final enquire = find.text('Enquire about this collection');
+      await tester.ensureVisible(enquire);
+      await tester.tap(enquire);
+      await tester.pumpAndSettle();
+      expect(
+        tester
+            .state<FormFieldState<String>>(
+              find.widgetWithText(
+                DropdownButtonFormField<String>,
+                'Product category',
+              ),
+            )
+            .value,
+        'Curtains',
+      );
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Save design'));
+      await tester.pumpAndSettle();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Open saved designs'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Curtains'));
+      await tester.pumpAndSettle();
+      expect(find.text('Product collection'), findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Remove saved design'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Book'));
       await tester.pumpAndSettle();
       expect(find.text('Request an appointment'), findsOneWidget);
-      await tester.tap(find.byIcon(Icons.bookmark_border).hitTestable().first);
+      await tester.tap(find.text('More'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Saved designs'));
       await tester.pumpAndSettle();
       expect(find.text('No saved designs yet'), findsOneWidget);
       await tester.tap(find.byIcon(Icons.more_horiz));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('About Ruby’s Signature'));
+      await tester.pumpAndSettle();
+      expect(find.text('Founder and chief designer'), findsOneWidget);
+      await tester.pageBack();
       await tester.pumpAndSettle();
       await tester.tap(find.text('Contact Ruby’s Signature'));
       await tester.pumpAndSettle();
       expect(find.text('Customer enquiry'), findsOneWidget);
     },
   );
+
+  testWidgets('design filters link published projects to a request', (
+    tester,
+  ) async {
+    await tester.binding.setSurfaceSize(const Size(360, 800));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    final catalog = (await tester.runAsync(
+      CatalogRepository(rootBundle).load,
+    ))!;
+    await tester.pumpWidget(MaterialApp(home: CustomerHome(catalog: catalog)));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Designs'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(FilterChip, 'Classic'));
+    await tester.pumpAndSettle();
+    expect(find.text('Noble Callista, Delhi'), findsNothing);
+    await tester.tap(find.text('Singh Residence, Chandigarh'));
+    await tester.pumpAndSettle();
+    expect(find.text('Chandigarh'), findsOneWidget);
+    await tester.tap(find.text('Request a similar design'));
+    await tester.pumpAndSettle();
+    expect(find.text('Design reference'), findsOneWidget);
+    expect(find.text('Singh Residence, Chandigarh'), findsOneWidget);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    expect(find.byTooltip('Open saved designs'), findsOneWidget);
+  });
 }
